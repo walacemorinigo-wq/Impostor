@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0c0809;
+  color: white;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.playerBox {
+  margin-right: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.playerBox img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.bottom {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+}
+
+#confirmBtn {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  padding: 10px;
+}
+
+#resultScreen {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+}
+
+.hidden {
+  display: none;
+}
